@@ -1,11 +1,11 @@
 command_id: 7E0.2211BD
 test_cases:
 - expected_values:
-    TAOS_PQ35_OIL_LVL_CRIT: 13.876
+    TAOS_EOT_ECM: 73.8
   response: 7E8056211BD0D8D
 - expected_values:
-    TAOS_PQ35_OIL_LVL_CRIT: 13.968
+    TAOS_EOT_ECM: 76.1
   response: 7E8056211BD0DA4
 - expected_values:
-    TAOS_PQ35_OIL_LVL_CRIT: 14.02
+    TAOS_EOT_ECM: 77.4
   response: 7E8056211BD0DB1
